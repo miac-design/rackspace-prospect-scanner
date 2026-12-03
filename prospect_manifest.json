@@ -1064,6 +1064,13 @@
       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/kernel-raises-60-million-to-help-ai-agents-make-payments/",
       "score": 45,
       "first_seen": "2026-12-02T12:10:56.778363"
+    },
+    "a724eefe4c90de45": {
+      "org": "Dollar Test Bank",
+      "domain": "",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/banks-put-ai-fraud-detection-dollar-test/",
+      "score": 45,
+      "first_seen": "2026-12-03T16:13:11.430008"
     }
   }
 }
