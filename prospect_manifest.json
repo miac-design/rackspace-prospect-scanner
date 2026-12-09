@@ -1071,6 +1071,13 @@
       "url": "https://www.pymnts.com/news/artificial-intelligence/2026/banks-put-ai-fraud-detection-dollar-test/",
       "score": 45,
       "first_seen": "2026-12-03T16:13:11.430008"
+    },
+    "ec1107d50800b602": {
+      "org": "GuardianMD",
+      "domain": "",
+      "url": "https://hitconsultant.net/2026/12/08/guardianmd-acquires-catalyst-consulting/",
+      "score": 43,
+      "first_seen": "2026-12-09T00:30:07.979176"
     }
   }
 }
